@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Калькулятор</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- defer гарантирует, что скрипт выполнится после загрузки разметки -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="calculator">
+    <h1>Калькулятор</h1>
+
+    <input type="text" id="num1" class="input" placeholder="Первое число" inputmode="decimal">
+    <input type="text" id="num2" class="input" placeholder="Второе число" inputmode="decimal">
+
+    <div class="buttons">
+      <button class="btn" data-op="sum">Сумма</button>
+      <button class="btn" data-op="diff">Разность</button>
+      <button class="btn" data-op="mult">Произведение</button>
+      <button class="btn" data-op="div">Деление</button>
+    </div>
+
+    <div id="result" class="result">Результат</div>
+  </div>
+</body>
+</html>
